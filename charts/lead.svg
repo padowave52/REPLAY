@@ -1,0 +1,1727 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="595.91952pt" height="307.91952pt" viewBox="0 0 595.91952 307.91952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T07:35:25.661571</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 307.91952 
+L 595.91952 307.91952 
+L 595.91952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 58.68 261.10702 
+L 582.95952 261.10702 
+L 582.95952 12.96 
+L 58.68 12.96 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 58.68 249.82761 
+L 85.538582 249.82761 
+L 85.538582 234.402776 
+L 58.68 234.402776 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #2767c5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 58.68 201.625003 
+L 152.685037 201.625003 
+L 152.685037 186.200169 
+L 58.68 186.200169 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #2767c5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 58.68 153.422396 
+L 260.119365 153.422396 
+L 260.119365 137.997562 
+L 58.68 137.997562 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #2767c5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 58.68 105.219789 
+L 313.836529 105.219789 
+L 313.836529 89.794955 
+L 58.68 89.794955 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #2767c5"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 58.68 57.017183 
+L 448.129439 57.017183 
+L 448.129439 41.592348 
+L 58.68 41.592348 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #2767c5"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 58.68 232.474672 
+L 206.402201 232.474672 
+L 206.402201 217.049837 
+L 58.68 217.049837 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #91b5ea"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 58.68 184.272065 
+L 246.690074 184.272065 
+L 246.690074 168.847231 
+L 58.68 168.847231 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #91b5ea"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 58.68 136.069458 
+L 206.402201 136.069458 
+L 206.402201 120.644624 
+L 58.68 120.644624 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #91b5ea"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 58.68 87.866851 
+L 139.255746 87.866851 
+L 139.255746 72.442017 
+L 58.68 72.442017 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #91b5ea"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 58.68 39.664244 
+L 488.417311 39.664244 
+L 488.417311 24.23941 
+L 58.68 24.23941 
+z
+" clip-path="url(#p6a179e364c)" style="fill: #91b5ea"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m10bb2d8b53" d="M 0 0 
+L 0 3.5 
+" style="stroke: #516479; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="58.68" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- 0 -->
+      <g style="fill: #516479" transform="translate(55.013047 277.175145) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-30" d="M 2133 -50 
+Q 1557 -50 1102 259 
+Q 647 569 391 1145 
+Q 135 1721 135 2489 
+Q 135 3257 391 3833 
+Q 647 4409 1102 4718 
+Q 1557 5028 2133 5028 
+Q 2717 5028 3168 4718 
+Q 3620 4409 3876 3836 
+Q 4132 3264 4132 2489 
+Q 4132 1714 3876 1141 
+Q 3620 569 3168 259 
+Q 2717 -50 2133 -50 
+z
+M 2133 441 
+Q 2567 441 2890 679 
+Q 3214 917 3395 1379 
+Q 3577 1842 3577 2489 
+Q 3577 3136 3395 3598 
+Q 3214 4060 2890 4298 
+Q 2567 4537 2133 4537 
+Q 1707 4537 1380 4298 
+Q 1053 4060 875 3598 
+Q 697 3136 697 2489 
+Q 697 1842 875 1379 
+Q 1053 917 1380 679 
+Q 1707 441 2133 441 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-30"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="125.826455" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- 5 -->
+      <g style="fill: #516479" transform="translate(122.159502 277.175145) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-35" d="M 1813 2944 
+Q 3883 2944 3883 1465 
+Q 3883 1031 3680 689 
+Q 3477 348 3068 149 
+Q 2660 -50 2062 -50 
+Q 1522 -50 1038 128 
+Q 555 306 270 597 
+L 526 1017 
+Q 761 761 1170 601 
+Q 1579 441 2055 441 
+Q 2667 441 2997 718 
+Q 3328 996 3328 1451 
+Q 3328 1956 2958 2212 
+Q 2589 2468 1693 2468 
+L 619 2468 
+L 882 4978 
+L 3613 4978 
+L 3613 4508 
+L 1344 4508 
+L 1173 2944 
+L 1813 2944 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-35"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="192.97291" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- 10 -->
+      <g style="fill: #516479" transform="translate(185.639004 277.175145) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-31" d="M 2624 0 
+L 2077 0 
+L 2077 4508 
+L 910 4508 
+L 910 4978 
+L 2624 4978 
+L 2624 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-31"/>
+       <use xlink:href="#Paperlogy-4Regular-30" transform="translate(66.666656 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="260.119365" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- 15 -->
+      <g style="fill: #516479" transform="translate(252.785459 277.175145) scale(0.11 -0.11)">
+       <use xlink:href="#Paperlogy-4Regular-31"/>
+       <use xlink:href="#Paperlogy-4Regular-35" transform="translate(66.666656 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="327.26582" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <!-- 20 -->
+      <g style="fill: #516479" transform="translate(319.931913 277.175145) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-32" d="M 3897 0 
+L 384 0 
+L 384 377 
+L 2446 2411 
+Q 2837 2795 2976 3065 
+Q 3115 3335 3115 3620 
+Q 3115 4053 2816 4298 
+Q 2517 4544 1963 4544 
+Q 1088 4544 626 3975 
+L 228 4274 
+Q 512 4636 967 4832 
+Q 1422 5028 2005 5028 
+Q 2759 5028 3210 4661 
+Q 3662 4295 3662 3669 
+Q 3662 3278 3491 2929 
+Q 3321 2581 2852 2119 
+L 1188 476 
+L 3897 476 
+L 3897 0 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-32"/>
+       <use xlink:href="#Paperlogy-4Regular-30" transform="translate(66.666656 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="394.412275" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 25 -->
+      <g style="fill: #516479" transform="translate(387.078368 277.175145) scale(0.11 -0.11)">
+       <use xlink:href="#Paperlogy-4Regular-32"/>
+       <use xlink:href="#Paperlogy-4Regular-35" transform="translate(66.666656 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="461.55873" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 30 -->
+      <g style="fill: #516479" transform="translate(454.224823 277.175145) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-33" d="M 2197 2844 
+Q 2980 2809 3388 2428 
+Q 3797 2048 3797 1429 
+Q 3797 1003 3591 668 
+Q 3385 334 2976 142 
+Q 2567 -50 1984 -50 
+Q 1437 -50 957 124 
+Q 477 299 192 597 
+L 434 1017 
+Q 683 761 1092 601 
+Q 1501 441 1970 441 
+Q 2581 441 2912 704 
+Q 3243 967 3243 1429 
+Q 3243 1899 2916 2155 
+Q 2589 2411 1913 2411 
+L 1550 2411 
+L 1550 2795 
+L 2916 4508 
+L 391 4508 
+L 391 4978 
+L 3598 4978 
+L 3598 4608 
+L 2197 2844 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-33"/>
+       <use xlink:href="#Paperlogy-4Regular-30" transform="translate(66.666656 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m10bb2d8b53" x="528.705184" y="261.10702" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 35 -->
+      <g style="fill: #516479" transform="translate(521.371278 277.175145) scale(0.11 -0.11)">
+       <use xlink:href="#Paperlogy-4Regular-33"/>
+       <use xlink:href="#Paperlogy-4Regular-35" transform="translate(66.666656 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_9">
+     <!-- 예약 선행시간 중앙값 (일) -->
+     <g style="fill: #516479" transform="translate(265.361713 292.601395) scale(0.11 -0.11)">
+      <defs>
+       <path id="Paperlogy-4Regular-c608" d="M 5191 -242 
+L 4701 -242 
+L 4701 5220 
+L 5191 5220 
+L 5191 -242 
+z
+M 3968 5191 
+L 3968 -149 
+L 3492 -149 
+L 3492 1387 
+L 2589 1387 
+Q 2368 28 1493 28 
+Q 903 28 608 643 
+Q 313 1259 313 2553 
+Q 313 3847 608 4462 
+Q 903 5077 1493 5077 
+Q 2311 5077 2560 3918 
+L 3492 3918 
+L 3492 5191 
+L 3968 5191 
+z
+M 1493 512 
+Q 1849 512 2023 1013 
+Q 2197 1515 2197 2553 
+Q 2197 3591 2023 4089 
+Q 1849 4587 1493 4587 
+Q 1138 4587 967 4089 
+Q 797 3591 797 2553 
+Q 797 1515 967 1013 
+Q 1138 512 1493 512 
+z
+M 3492 3420 
+L 2624 3420 
+Q 2674 3129 2674 2553 
+Q 2674 2091 2653 1877 
+L 3492 1877 
+L 3492 3420 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c57d" d="M 4900 3200 
+L 5653 3200 
+L 5653 2731 
+L 4900 2731 
+L 4900 1956 
+L 4388 1956 
+L 4388 5220 
+L 4900 5220 
+L 4900 4558 
+L 5653 4558 
+L 5653 4082 
+L 4900 4082 
+L 4900 3200 
+z
+M 1849 2140 
+Q 1365 2140 1002 2336 
+Q 640 2532 444 2876 
+Q 249 3221 249 3648 
+Q 249 4075 444 4419 
+Q 640 4764 1002 4960 
+Q 1365 5156 1849 5156 
+Q 2333 5156 2692 4960 
+Q 3051 4764 3246 4423 
+Q 3442 4082 3442 3648 
+Q 3442 3214 3246 2873 
+Q 3051 2532 2692 2336 
+Q 2333 2140 1849 2140 
+z
+M 1849 4700 
+Q 1365 4700 1066 4416 
+Q 768 4132 768 3648 
+Q 768 3164 1066 2880 
+Q 1365 2596 1849 2596 
+Q 2333 2596 2631 2884 
+Q 2930 3172 2930 3648 
+Q 2930 4124 2631 4412 
+Q 2333 4700 1849 4700 
+z
+M 4900 1636 
+L 4900 -228 
+L 4381 -228 
+L 4381 1159 
+L 612 1159 
+L 612 1636 
+L 4900 1636 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-20" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c120" d="M 3257 3620 
+L 3257 4110 
+L 4573 4110 
+L 4573 5220 
+L 5085 5220 
+L 5085 1152 
+L 4573 1152 
+L 4573 3620 
+L 3257 3620 
+z
+M 1934 3264 
+Q 1650 2716 1223 2371 
+Q 797 2027 249 1941 
+L 249 2446 
+Q 733 2546 1095 2937 
+Q 1458 3328 1646 3911 
+Q 1835 4494 1842 5163 
+L 2354 5134 
+Q 2354 4359 2133 3740 
+L 3783 2354 
+L 3449 1963 
+L 1934 3264 
+z
+M 5205 -156 
+L 711 -156 
+L 711 1543 
+L 1230 1543 
+L 1230 334 
+L 5205 334 
+L 5205 -156 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-d589" d="M 142 4288 
+L 142 4715 
+L 1294 4715 
+L 1294 5298 
+L 1799 5298 
+L 1799 4715 
+L 2901 4715 
+L 2901 4288 
+L 142 4288 
+z
+M 3314 2027 
+L 3314 5191 
+L 3790 5191 
+L 3790 3904 
+L 4708 3904 
+L 4708 5220 
+L 5191 5220 
+L 5191 1835 
+L 4708 1835 
+L 4708 3420 
+L 3790 3420 
+L 3790 2027 
+L 3314 2027 
+z
+M 2766 2958 
+Q 2766 2503 2421 2229 
+Q 2077 1956 1557 1956 
+Q 1031 1956 690 2226 
+Q 349 2496 349 2958 
+Q 349 3413 690 3687 
+Q 1031 3961 1557 3961 
+Q 2077 3961 2421 3687 
+Q 2766 3413 2766 2958 
+z
+M 818 2958 
+Q 818 2702 1020 2531 
+Q 1223 2361 1557 2361 
+Q 1892 2361 2094 2531 
+Q 2297 2702 2297 2958 
+Q 2297 3214 2094 3385 
+Q 1892 3556 1557 3556 
+Q 1223 3556 1020 3385 
+Q 818 3214 818 2958 
+z
+M 2965 1707 
+Q 3989 1707 4622 1472 
+Q 5255 1237 5255 740 
+Q 5255 235 4626 3 
+Q 3997 -228 2965 -228 
+Q 1934 -228 1305 3 
+Q 676 235 676 740 
+Q 676 1237 1308 1472 
+Q 1941 1707 2965 1707 
+z
+M 2965 199 
+Q 3733 199 4224 334 
+Q 4715 469 4715 740 
+Q 4715 1003 4220 1138 
+Q 3726 1273 2965 1273 
+Q 2197 1273 1703 1138 
+Q 1209 1003 1209 740 
+Q 1209 469 1703 334 
+Q 2197 199 2965 199 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c2dc" d="M 5049 -242 
+L 4530 -242 
+L 4530 5220 
+L 5049 5220 
+L 5049 -242 
+z
+M 2517 5063 
+Q 2503 3769 2297 2795 
+L 4011 427 
+L 3598 114 
+L 2133 2169 
+Q 1856 1237 1397 700 
+Q 939 164 334 100 
+L 334 633 
+Q 861 725 1230 1340 
+Q 1600 1956 1792 2930 
+Q 1984 3904 1991 5077 
+L 2517 5063 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-ac04" d="M 5653 3364 
+L 4900 3364 
+L 4900 1159 
+L 4388 1159 
+L 4388 5220 
+L 4900 5220 
+L 4900 3876 
+L 5653 3876 
+L 5653 3364 
+z
+M 3342 4359 
+Q 3342 3228 2542 2631 
+Q 1742 2034 377 2034 
+L 377 2524 
+Q 1522 2524 2176 2986 
+Q 2830 3449 2830 4302 
+L 2830 4594 
+L 377 4594 
+L 377 5070 
+L 3342 5070 
+L 3342 4359 
+z
+M 5056 334 
+L 5056 -156 
+L 597 -156 
+L 597 1522 
+L 1117 1522 
+L 1117 334 
+L 5056 334 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c911" d="M 2709 3883 
+Q 2340 3541 1746 3352 
+Q 1152 3164 505 3150 
+L 505 3598 
+Q 974 3612 1433 3744 
+Q 1892 3876 2219 4121 
+Q 2546 4366 2624 4700 
+L 597 4700 
+L 597 5141 
+L 5035 5141 
+L 5035 4700 
+L 3179 4700 
+Q 3143 4437 3037 4260 
+L 5177 3556 
+L 5035 3129 
+L 2709 3883 
+z
+M 3072 1700 
+Q 3968 1678 4522 1447 
+Q 5077 1216 5077 740 
+Q 5077 220 4451 -11 
+Q 3826 -242 2816 -242 
+Q 1806 -242 1177 -11 
+Q 548 220 548 740 
+Q 548 1216 1106 1447 
+Q 1664 1678 2560 1700 
+L 2560 2276 
+L 228 2276 
+L 228 2716 
+L 5405 2716 
+L 5405 2276 
+L 3072 2276 
+L 3072 1700 
+z
+M 4537 740 
+Q 4537 1024 4046 1148 
+Q 3556 1273 2816 1273 
+Q 2077 1273 1582 1148 
+Q 1088 1024 1088 740 
+Q 1088 448 1582 320 
+Q 2077 192 2816 192 
+Q 3556 192 4046 320 
+Q 4537 448 4537 740 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c559" d="M 5653 3541 
+L 4900 3541 
+L 4900 2197 
+L 4388 2197 
+L 4388 5220 
+L 4900 5220 
+L 4900 4060 
+L 5653 4060 
+L 5653 3541 
+z
+M 1856 2396 
+Q 1373 2396 1013 2570 
+Q 654 2745 458 3058 
+Q 263 3371 263 3776 
+Q 263 4181 458 4494 
+Q 654 4807 1013 4981 
+Q 1373 5156 1856 5156 
+Q 2340 5156 2699 4981 
+Q 3058 4807 3250 4494 
+Q 3442 4181 3442 3776 
+Q 3442 3371 3250 3058 
+Q 3058 2745 2699 2570 
+Q 2340 2396 1856 2396 
+z
+M 1856 4708 
+Q 1365 4708 1070 4459 
+Q 775 4210 775 3776 
+Q 775 3342 1070 3093 
+Q 1365 2844 1856 2844 
+Q 2340 2844 2635 3093 
+Q 2930 3342 2930 3776 
+Q 2930 4210 2635 4459 
+Q 2340 4708 1856 4708 
+z
+M 2809 1998 
+Q 3783 1998 4380 1721 
+Q 4978 1444 4978 882 
+Q 4978 320 4380 46 
+Q 3783 -228 2809 -228 
+Q 1842 -228 1241 46 
+Q 640 320 640 882 
+Q 640 1444 1241 1721 
+Q 1842 1998 2809 1998 
+z
+M 2809 220 
+Q 3527 220 3982 391 
+Q 4437 562 4437 882 
+Q 4437 1209 3982 1379 
+Q 3527 1550 2809 1550 
+Q 2091 1550 1636 1379 
+Q 1181 1209 1181 882 
+Q 1181 562 1636 391 
+Q 2091 220 2809 220 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-ac12" d="M 5653 3570 
+L 4900 3570 
+L 4900 2375 
+L 4388 2375 
+L 4388 5220 
+L 4900 5220 
+L 4900 4089 
+L 5653 4089 
+L 5653 3570 
+z
+M 3342 4508 
+Q 3342 2482 377 2482 
+L 377 2951 
+Q 2830 2965 2830 4437 
+L 2830 4608 
+L 377 4608 
+L 377 5070 
+L 3342 5070 
+L 3342 4508 
+z
+M 4530 2155 
+Q 4523 1692 4395 1237 
+L 5440 164 
+L 5120 -185 
+L 4210 796 
+Q 4004 356 3684 100 
+Q 3364 -156 2987 -156 
+L 2987 320 
+Q 3271 327 3513 597 
+Q 3755 868 3900 1301 
+Q 4046 1735 4046 2197 
+L 4530 2155 
+z
+M 2788 2126 
+L 2788 -156 
+L 519 -156 
+L 519 2126 
+L 996 2126 
+L 996 1451 
+L 2304 1451 
+L 2304 2126 
+L 2788 2126 
+z
+M 2304 1038 
+L 996 1038 
+L 996 263 
+L 2304 263 
+L 2304 1038 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-28" d="M 1323 -348 
+Q 981 206 796 931 
+Q 612 1657 612 2489 
+Q 612 3321 796 4053 
+Q 981 4786 1323 5326 
+L 1778 5326 
+Q 1415 4722 1244 4021 
+Q 1074 3321 1074 2489 
+Q 1074 1657 1244 956 
+Q 1415 256 1778 -348 
+L 1323 -348 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c77c" d="M 4530 2532 
+L 4530 5220 
+L 5049 5220 
+L 5049 2532 
+L 4530 2532 
+z
+M 1941 5156 
+Q 2425 5156 2787 4992 
+Q 3150 4828 3342 4544 
+Q 3534 4260 3534 3890 
+Q 3534 3527 3342 3239 
+Q 3150 2951 2787 2791 
+Q 2425 2631 1941 2631 
+Q 1451 2631 1092 2791 
+Q 733 2951 541 3235 
+Q 349 3520 349 3890 
+Q 349 4260 541 4544 
+Q 733 4828 1092 4992 
+Q 1451 5156 1941 5156 
+z
+M 1941 4715 
+Q 1451 4715 1152 4498 
+Q 853 4281 853 3890 
+Q 853 3499 1152 3285 
+Q 1451 3072 1941 3072 
+Q 2432 3072 2730 3285 
+Q 3029 3499 3029 3890 
+Q 3029 4281 2730 4498 
+Q 2432 4715 1941 4715 
+z
+M 1266 832 
+L 1266 256 
+L 5191 256 
+L 5191 -156 
+L 754 -156 
+L 754 1216 
+L 4537 1216 
+L 4537 1799 
+L 740 1799 
+L 740 2212 
+L 5049 2212 
+L 5049 832 
+L 1266 832 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-29" d="M 221 -348 
+Q 583 256 750 960 
+Q 917 1664 917 2489 
+Q 917 3314 750 4018 
+Q 583 4722 221 5326 
+L 669 5326 
+Q 1010 4786 1191 4057 
+Q 1373 3328 1373 2489 
+Q 1373 1657 1191 931 
+Q 1010 206 669 -348 
+L 221 -348 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Paperlogy-4Regular-c608"/>
+      <use xlink:href="#Paperlogy-4Regular-c57d" transform="translate(87.999985 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-20" transform="translate(175.999969 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c120" transform="translate(197.999954 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-d589" transform="translate(285.999939 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c2dc" transform="translate(373.999924 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-ac04" transform="translate(461.999908 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-20" transform="translate(549.999893 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c911" transform="translate(571.999878 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c559" transform="translate(659.999863 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-ac12" transform="translate(747.999847 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-20" transform="translate(835.999832 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-28" transform="translate(857.999817 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c77c" transform="translate(889.110916 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-29" transform="translate(977.110901 0)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m62284d88d9" d="M 0 0 
+L -3.5 0 
+" style="stroke: #516479; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m62284d88d9" x="58.68" y="233.438724" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- 농구 -->
+      <g style="fill: #516479" transform="translate(32.32 237.972786) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-b18d" d="M 5405 2233 
+L 228 2233 
+L 228 2674 
+L 2560 2674 
+L 2560 3314 
+L 619 3314 
+L 619 5212 
+L 1131 5212 
+L 1131 3755 
+L 5077 3755 
+L 5077 3314 
+L 3072 3314 
+L 3072 2674 
+L 5405 2674 
+L 5405 2233 
+z
+M 2816 1721 
+Q 3826 1721 4455 1490 
+Q 5085 1259 5085 740 
+Q 5085 220 4452 -14 
+Q 3819 -249 2816 -249 
+Q 1813 -249 1180 -14 
+Q 548 220 548 740 
+Q 548 1259 1177 1490 
+Q 1806 1721 2816 1721 
+z
+M 2816 185 
+Q 3549 185 4046 316 
+Q 4544 448 4544 740 
+Q 4544 1024 4046 1155 
+Q 3549 1287 2816 1287 
+Q 2084 1287 1582 1155 
+Q 1081 1024 1081 740 
+Q 1081 448 1579 316 
+Q 2077 185 2816 185 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-ad6c" d="M 583 4572 
+L 583 5077 
+L 5021 5077 
+L 5021 2610 
+L 4487 2610 
+L 4487 4572 
+L 583 4572 
+z
+M 3044 1600 
+L 3044 -370 
+L 2525 -370 
+L 2525 1600 
+L 228 1600 
+L 228 2119 
+L 5405 2119 
+L 5405 1600 
+L 3044 1600 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-b18d"/>
+       <use xlink:href="#Paperlogy-4Regular-ad6c" transform="translate(87.999985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m62284d88d9" x="58.68" y="185.236117" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <!-- 배드민턴 -->
+      <g style="fill: #516479" transform="translate(12.96 189.770179) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-bc30" d="M 5191 -242 
+L 4701 -242 
+L 4701 2475 
+L 3762 2475 
+L 3762 -149 
+L 3278 -149 
+L 3278 5191 
+L 3762 5191 
+L 3762 2980 
+L 4701 2980 
+L 4701 5220 
+L 5191 5220 
+L 5191 -242 
+z
+M 2603 5049 
+L 2603 100 
+L 405 100 
+L 405 5049 
+L 882 5049 
+L 882 3100 
+L 2119 3100 
+L 2119 5049 
+L 2603 5049 
+z
+M 2119 2610 
+L 882 2610 
+L 882 590 
+L 2119 590 
+L 2119 2610 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-b4dc" d="M 1102 4508 
+L 1102 2318 
+L 5106 2318 
+L 5106 1820 
+L 590 1820 
+L 590 5006 
+L 5049 5006 
+L 5049 4508 
+L 1102 4508 
+z
+M 228 36 
+L 228 540 
+L 5405 540 
+L 5405 36 
+L 228 36 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-bbfc" d="M 4530 1159 
+L 4530 5220 
+L 5049 5220 
+L 5049 1159 
+L 4530 1159 
+z
+M 484 2155 
+L 484 5070 
+L 3541 5070 
+L 3541 2155 
+L 484 2155 
+z
+M 3037 4601 
+L 996 4601 
+L 996 2631 
+L 3037 2631 
+L 3037 4601 
+z
+M 5198 334 
+L 5198 -156 
+L 690 -156 
+L 690 1586 
+L 1209 1586 
+L 1209 334 
+L 5198 334 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-d134" d="M 3641 3385 
+L 3641 3868 
+L 4573 3868 
+L 4573 5220 
+L 5085 5220 
+L 5085 1138 
+L 4573 1138 
+L 4573 3385 
+L 3641 3385 
+z
+M 3897 2183 
+Q 3655 2062 3189 1994 
+Q 2724 1927 2126 1927 
+L 462 1927 
+L 462 5070 
+L 3506 5070 
+L 3506 4629 
+L 967 4629 
+L 967 3712 
+L 3278 3712 
+L 3278 3285 
+L 967 3285 
+L 967 2368 
+L 2169 2368 
+Q 2731 2368 3182 2435 
+Q 3634 2503 3897 2624 
+L 3897 2183 
+z
+M 5220 -156 
+L 711 -156 
+L 711 1387 
+L 1230 1387 
+L 1230 327 
+L 5220 327 
+L 5220 -156 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-bc30"/>
+       <use xlink:href="#Paperlogy-4Regular-b4dc" transform="translate(87.999985 0)"/>
+       <use xlink:href="#Paperlogy-4Regular-bbfc" transform="translate(175.999969 0)"/>
+       <use xlink:href="#Paperlogy-4Regular-d134" transform="translate(263.999954 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m62284d88d9" x="58.68" y="137.03351" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <!-- 풋살 -->
+      <g style="fill: #516479" transform="translate(32.32 141.567572) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-d48b" d="M 533 3058 
+L 533 3499 
+L 1479 3499 
+L 1479 4708 
+L 590 4708 
+L 590 5141 
+L 5042 5141 
+L 5042 4708 
+L 4146 4708 
+L 4146 3499 
+L 5092 3499 
+L 5092 3058 
+L 533 3058 
+z
+M 3634 3499 
+L 3634 4708 
+L 1998 4708 
+L 1998 3499 
+L 3634 3499 
+z
+M 5405 2091 
+L 3072 2091 
+L 3072 1593 
+L 2560 1593 
+L 2560 2091 
+L 228 2091 
+L 228 2539 
+L 5405 2539 
+L 5405 2091 
+z
+M 3165 1380 
+Q 3115 1138 2994 932 
+L 5184 235 
+L 5042 -220 
+L 2695 569 
+Q 2318 206 1731 25 
+Q 1145 -156 491 -156 
+L 491 313 
+Q 1287 313 1902 611 
+Q 2517 910 2653 1458 
+L 3165 1380 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-c0b4" d="M 5653 3797 
+L 4900 3797 
+L 4900 2532 
+L 4388 2532 
+L 4388 5220 
+L 4900 5220 
+L 4900 4288 
+L 5653 4288 
+L 5653 3797 
+z
+M 1949 3691 
+Q 1678 3264 1241 2983 
+Q 804 2702 249 2617 
+L 249 3100 
+Q 740 3200 1106 3498 
+Q 1472 3797 1664 4231 
+Q 1856 4665 1863 5163 
+L 2375 5134 
+Q 2375 4608 2183 4103 
+L 3854 3115 
+L 3598 2702 
+L 1949 3691 
+z
+M 5042 256 
+L 5042 -156 
+L 605 -156 
+L 605 1216 
+L 4388 1216 
+L 4388 1799 
+L 590 1799 
+L 590 2212 
+L 4900 2212 
+L 4900 839 
+L 1131 839 
+L 1131 256 
+L 5042 256 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-d48b"/>
+       <use xlink:href="#Paperlogy-4Regular-c0b4" transform="translate(87.999985 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m62284d88d9" x="58.68" y="88.830903" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <!-- 테니스 -->
+      <g style="fill: #516479" transform="translate(22.64 93.364966) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-d14c" d="M 5191 -242 
+L 4701 -242 
+L 4701 5220 
+L 5191 5220 
+L 5191 -242 
+z
+M 3940 5191 
+L 3940 -149 
+L 3449 -149 
+L 3449 2396 
+L 2688 2396 
+L 2688 2901 
+L 3449 2901 
+L 3449 5191 
+L 3940 5191 
+z
+M 1365 569 
+Q 2340 569 2930 832 
+L 2930 356 
+Q 2382 100 1344 100 
+L 405 100 
+L 405 5006 
+L 2674 5006 
+L 2674 4537 
+L 896 4537 
+L 896 2844 
+L 2411 2844 
+L 2411 2375 
+L 896 2375 
+L 896 569 
+L 1365 569 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-b2c8" d="M 4530 -249 
+L 4530 5220 
+L 5049 5220 
+L 5049 -242 
+L 4530 -249 
+z
+M 2667 597 
+Q 3037 597 3403 672 
+Q 3769 747 4011 868 
+L 4011 370 
+Q 3776 242 3410 171 
+Q 3044 100 2667 100 
+L 541 100 
+L 541 5042 
+L 1067 5042 
+L 1067 597 
+L 2667 597 
+z
+" transform="scale(0.015625)"/>
+        <path id="Paperlogy-4Regular-c2a4" d="M 2738 3456 
+Q 2290 2702 1653 2250 
+Q 1017 1799 327 1799 
+L 327 2311 
+Q 889 2311 1408 2702 
+Q 1927 3093 2300 3751 
+Q 2674 4409 2816 5191 
+L 3342 5084 
+Q 3229 4480 2958 3883 
+L 5262 2204 
+L 4985 1785 
+L 2738 3456 
+z
+M 5405 540 
+L 5405 36 
+L 228 36 
+L 228 540 
+L 5405 540 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-d14c"/>
+       <use xlink:href="#Paperlogy-4Regular-b2c8" transform="translate(87.999985 0)"/>
+       <use xlink:href="#Paperlogy-4Regular-c2a4" transform="translate(175.999969 0)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m62284d88d9" x="58.68" y="40.628296" style="fill: #516479; stroke: #516479; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <!-- 축구 -->
+      <g style="fill: #516479" transform="translate(32.32 45.162359) scale(0.11 -0.11)">
+       <defs>
+        <path id="Paperlogy-4Regular-cd95" d="M 2667 3641 
+Q 2290 3271 1682 3072 
+Q 1074 2873 441 2859 
+L 441 3300 
+Q 882 3314 1337 3442 
+Q 1792 3570 2130 3819 
+Q 2468 4068 2567 4402 
+L 548 4402 
+L 548 4843 
+L 2560 4843 
+L 2560 5440 
+L 3079 5440 
+L 3079 4843 
+L 5085 4843 
+L 5085 4402 
+L 3136 4402 
+Q 3108 4203 2987 3996 
+L 5205 3271 
+L 5063 2852 
+L 2667 3641 
+z
+M 3072 1316 
+L 5028 1316 
+L 5028 -235 
+L 4516 -235 
+L 4516 875 
+L 555 875 
+L 555 1316 
+L 2560 1316 
+L 2560 1963 
+L 228 1963 
+L 228 2418 
+L 5405 2418 
+L 5405 1963 
+L 3072 1963 
+L 3072 1316 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#Paperlogy-4Regular-cd95"/>
+       <use xlink:href="#Paperlogy-4Regular-ad6c" transform="translate(87.999985 0)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_13">
+    <path d="M 58.68 261.10702 
+L 58.68 12.96 
+" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 58.68 261.10702 
+L 582.95952 261.10702 
+" style="fill: none; stroke: #dce4ef; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <!-- 2 -->
+    <g style="fill: #24364e" transform="translate(88.538582 245.470193) scale(0.11 -0.11)">
+     <use xlink:href="#Paperlogy-4Regular-32"/>
+    </g>
+   </g>
+   <g id="text_16">
+    <!-- 7 -->
+    <g style="fill: #24364e" transform="translate(155.685037 197.267586) scale(0.11 -0.11)">
+     <defs>
+      <path id="Paperlogy-4Regular-37" d="M 3940 4608 
+L 1856 0 
+L 1252 0 
+L 3300 4501 
+L 768 4501 
+L 768 3577 
+L 263 3577 
+L 263 4978 
+L 3940 4978 
+L 3940 4608 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Paperlogy-4Regular-37"/>
+    </g>
+   </g>
+   <g id="text_17">
+    <!-- 15 -->
+    <g style="fill: #24364e" transform="translate(263.119365 149.064979) scale(0.11 -0.11)">
+     <use xlink:href="#Paperlogy-4Regular-31"/>
+     <use xlink:href="#Paperlogy-4Regular-35" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="text_18">
+    <!-- 19 -->
+    <g style="fill: #24364e" transform="translate(316.836529 100.862372) scale(0.11 -0.11)">
+     <defs>
+      <path id="Paperlogy-4Regular-39" d="M 1927 5028 
+Q 2916 5028 3449 4373 
+Q 3982 3719 3982 2532 
+Q 3982 1700 3697 1120 
+Q 3413 540 2897 245 
+Q 2382 -50 1693 -50 
+Q 953 -50 498 235 
+L 718 661 
+Q 1067 434 1685 434 
+Q 2453 434 2908 899 
+Q 3364 1365 3406 2261 
+L 3413 2496 
+Q 3413 2709 3385 2901 
+Q 3221 2468 2823 2229 
+Q 2425 1991 1892 1991 
+Q 1401 1991 1020 2176 
+Q 640 2361 426 2698 
+Q 213 3036 213 3484 
+Q 213 3947 437 4295 
+Q 661 4644 1052 4836 
+Q 1444 5028 1927 5028 
+z
+M 1991 2432 
+Q 2354 2432 2642 2574 
+Q 2930 2716 3086 2965 
+Q 3243 3214 3243 3513 
+Q 3243 3790 3093 4035 
+Q 2944 4281 2649 4430 
+Q 2354 4580 1949 4580 
+Q 1415 4580 1088 4288 
+Q 761 3996 761 3513 
+Q 761 3015 1091 2723 
+Q 1422 2432 1991 2432 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Paperlogy-4Regular-31"/>
+     <use xlink:href="#Paperlogy-4Regular-39" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <!-- 29 -->
+    <g style="fill: #24364e" transform="translate(451.129439 52.659766) scale(0.11 -0.11)">
+     <use xlink:href="#Paperlogy-4Regular-32"/>
+     <use xlink:href="#Paperlogy-4Regular-39" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="text_20">
+    <!-- 11 -->
+    <g style="fill: #24364e" transform="translate(209.402201 228.117254) scale(0.11 -0.11)">
+     <use xlink:href="#Paperlogy-4Regular-31"/>
+     <use xlink:href="#Paperlogy-4Regular-31" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="text_21">
+    <!-- 14 -->
+    <g style="fill: #24364e" transform="translate(249.690074 179.914648) scale(0.11 -0.11)">
+     <defs>
+      <path id="Paperlogy-4Regular-34" d="M 3406 1301 
+L 3406 0 
+L 2866 0 
+L 2866 1301 
+L 64 1301 
+L 64 1685 
+L 2688 4978 
+L 3285 4978 
+L 754 1778 
+L 2873 1778 
+L 2873 2923 
+L 3406 2923 
+L 3406 1778 
+L 4395 1778 
+L 4395 1301 
+L 3406 1301 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Paperlogy-4Regular-31"/>
+     <use xlink:href="#Paperlogy-4Regular-34" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="text_22">
+    <!-- 11 -->
+    <g style="fill: #24364e" transform="translate(209.402201 131.712041) scale(0.11 -0.11)">
+     <use xlink:href="#Paperlogy-4Regular-31"/>
+     <use xlink:href="#Paperlogy-4Regular-31" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="text_23">
+    <!-- 6 -->
+    <g style="fill: #24364e" transform="translate(142.255746 83.509434) scale(0.11 -0.11)">
+     <defs>
+      <path id="Paperlogy-4Regular-36" d="M 2375 2987 
+Q 2866 2987 3246 2802 
+Q 3627 2617 3840 2279 
+Q 4053 1941 4053 1493 
+Q 4053 1031 3829 682 
+Q 3605 334 3217 142 
+Q 2830 -50 2347 -50 
+Q 1358 -50 821 604 
+Q 285 1259 285 2446 
+Q 285 3278 569 3857 
+Q 853 4437 1372 4732 
+Q 1892 5028 2574 5028 
+Q 3321 5028 3776 4743 
+L 3549 4324 
+Q 3200 4551 2589 4551 
+Q 1778 4551 1315 4035 
+Q 853 3520 853 2539 
+Q 853 2354 889 2091 
+Q 1053 2517 1451 2752 
+Q 1849 2987 2375 2987 
+z
+M 2318 398 
+Q 2852 398 3182 693 
+Q 3513 988 3513 1472 
+Q 3513 1963 3182 2254 
+Q 2852 2546 2283 2546 
+Q 1920 2546 1632 2403 
+Q 1344 2261 1184 2012 
+Q 1024 1764 1024 1465 
+Q 1024 1188 1173 942 
+Q 1323 697 1618 547 
+Q 1913 398 2318 398 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#Paperlogy-4Regular-36"/>
+    </g>
+   </g>
+   <g id="text_24">
+    <!-- 32 -->
+    <g style="fill: #24364e" transform="translate(491.417311 35.306827) scale(0.11 -0.11)">
+     <use xlink:href="#Paperlogy-4Regular-33"/>
+     <use xlink:href="#Paperlogy-4Regular-32" transform="translate(66.666656 0)"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="patch_15">
+     <path d="M 484.17952 231.922645 
+L 506.17952 231.922645 
+L 506.17952 224.222645 
+L 484.17952 224.222645 
+z
+" style="fill: #2767c5"/>
+    </g>
+    <g id="text_25">
+     <!-- 대관일자 -->
+     <g style="fill: #24364e" transform="translate(514.97952 231.922645) scale(0.11 -0.11)">
+      <defs>
+       <path id="Paperlogy-4Regular-b300" d="M 5191 -242 
+L 4701 -242 
+L 4701 2475 
+L 3762 2475 
+L 3762 -149 
+L 3278 -149 
+L 3278 5191 
+L 3762 5191 
+L 3762 2980 
+L 4701 2980 
+L 4701 5220 
+L 5191 5220 
+L 5191 -242 
+z
+M 1657 583 
+Q 1991 583 2311 640 
+Q 2631 697 2866 796 
+L 2866 320 
+Q 2631 213 2297 156 
+Q 1963 100 1593 100 
+L 405 100 
+L 405 5006 
+L 2645 5006 
+L 2645 4523 
+L 903 4523 
+L 903 583 
+L 1657 583 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-ad00" d="M 5653 3179 
+L 4914 3179 
+L 4914 1067 
+L 4395 1067 
+L 4395 5220 
+L 4914 5220 
+L 4914 3684 
+L 5653 3684 
+L 5653 3179 
+z
+M 491 4644 
+L 491 5120 
+L 3399 5120 
+L 3399 3001 
+L 2887 3001 
+L 2887 4644 
+L 491 4644 
+z
+M 3933 2219 
+Q 3470 1998 2141 1998 
+L 228 1998 
+L 228 2468 
+L 1309 2468 
+L 1309 3826 
+L 1821 3826 
+L 1821 2468 
+L 2162 2468 
+Q 3442 2468 3933 2688 
+L 3933 2219 
+z
+M 5070 313 
+L 5070 -156 
+L 612 -156 
+L 612 1422 
+L 1124 1422 
+L 1124 313 
+L 5070 313 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c790" d="M 4900 2446 
+L 4900 -242 
+L 4388 -242 
+L 4388 5220 
+L 4900 5220 
+L 4900 2958 
+L 5653 2958 
+L 5653 2446 
+L 4900 2446 
+z
+M 2318 4508 
+Q 2304 3477 2162 2688 
+L 3861 462 
+L 3456 149 
+L 1998 2076 
+Q 1742 1202 1308 693 
+Q 875 185 299 100 
+L 299 633 
+Q 761 732 1095 1255 
+Q 1429 1778 1610 2617 
+Q 1792 3456 1806 4508 
+L 413 4508 
+L 413 5006 
+L 3677 5006 
+L 3677 4508 
+L 2318 4508 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Paperlogy-4Regular-b300"/>
+      <use xlink:href="#Paperlogy-4Regular-ad00" transform="translate(87.999985 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c77c" transform="translate(175.999969 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c790" transform="translate(263.999954 0)"/>
+     </g>
+    </g>
+    <g id="patch_16">
+     <path d="M 484.17952 248.848895 
+L 506.17952 248.848895 
+L 506.17952 241.148895 
+L 484.17952 241.148895 
+z
+" style="fill: #91b5ea"/>
+    </g>
+    <g id="text_26">
+     <!-- 시설예약신청 -->
+     <g style="fill: #24364e" transform="translate(514.97952 248.848895) scale(0.11 -0.11)">
+      <defs>
+       <path id="Paperlogy-4Regular-c124" d="M 3257 3904 
+L 3257 4388 
+L 4573 4388 
+L 4573 5220 
+L 5085 5220 
+L 5085 2489 
+L 4573 2489 
+L 4573 3904 
+L 3257 3904 
+z
+M 1941 3669 
+Q 1678 3228 1244 2936 
+Q 811 2645 249 2553 
+L 249 3036 
+Q 740 3136 1099 3445 
+Q 1458 3755 1646 4199 
+Q 1835 4644 1842 5163 
+L 2354 5134 
+Q 2354 4572 2169 4082 
+L 3776 3008 
+L 3513 2617 
+L 1941 3669 
+z
+M 5227 -156 
+L 733 -156 
+L 733 1202 
+L 4580 1202 
+L 4580 1764 
+L 718 1764 
+L 718 2169 
+L 5085 2169 
+L 5085 818 
+L 1245 818 
+L 1245 249 
+L 5227 249 
+L 5227 -156 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-c2e0" d="M 4530 1159 
+L 4530 5220 
+L 5049 5220 
+L 5049 1159 
+L 4530 1159 
+z
+M 2041 3335 
+Q 1749 2795 1308 2443 
+Q 868 2091 313 2005 
+L 313 2510 
+Q 811 2610 1184 2994 
+Q 1557 3378 1756 3947 
+Q 1956 4516 1956 5163 
+L 2468 5134 
+Q 2468 4402 2247 3790 
+L 3947 2453 
+L 3634 2055 
+L 2041 3335 
+z
+M 5198 -156 
+L 690 -156 
+L 690 1543 
+L 1209 1543 
+L 1209 334 
+L 5198 334 
+L 5198 -156 
+z
+" transform="scale(0.015625)"/>
+       <path id="Paperlogy-4Regular-ccad" d="M 1984 3236 
+Q 1728 2773 1301 2474 
+Q 875 2176 334 2105 
+L 334 2574 
+Q 946 2688 1333 3132 
+Q 1721 3577 1799 4231 
+L 391 4231 
+L 391 4686 
+L 1813 4686 
+L 1813 5319 
+L 2333 5319 
+L 2333 4686 
+L 3726 4686 
+L 3726 4231 
+L 2325 4231 
+Q 2290 3876 2205 3655 
+L 3812 2553 
+L 3563 2148 
+L 1984 3236 
+z
+M 4573 5220 
+L 5085 5220 
+L 5085 1963 
+L 4573 1963 
+L 4573 3356 
+L 3520 3356 
+L 3520 3833 
+L 4573 3833 
+L 4573 5220 
+z
+M 2916 1771 
+Q 3925 1771 4537 1532 
+Q 5149 1294 5149 768 
+Q 5149 249 4541 10 
+Q 3933 -228 2916 -228 
+Q 1906 -228 1298 10 
+Q 690 249 690 768 
+Q 690 1294 1298 1532 
+Q 1906 1771 2916 1771 
+z
+M 2916 206 
+Q 3677 206 4142 345 
+Q 4608 484 4608 768 
+Q 4608 1060 4142 1195 
+Q 3677 1330 2916 1330 
+Q 2162 1330 1696 1191 
+Q 1230 1052 1230 768 
+Q 1230 484 1699 345 
+Q 2169 206 2916 206 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#Paperlogy-4Regular-c2dc"/>
+      <use xlink:href="#Paperlogy-4Regular-c124" transform="translate(87.999985 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c608" transform="translate(175.999969 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c57d" transform="translate(263.999954 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-c2e0" transform="translate(351.999939 0)"/>
+      <use xlink:href="#Paperlogy-4Regular-ccad" transform="translate(439.999924 0)"/>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6a179e364c">
+   <rect x="58.68" y="12.96" width="524.27952" height="248.14702"/>
+  </clipPath>
+ </defs>
+</svg>
